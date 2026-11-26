@@ -1,0 +1,7 @@
+# nina-suma.ch
+# Prototyp: jede Seite trägt <meta name="robots" content="noindex, nofollow">.
+# Das Crawlen bleibt offen, damit Suchmaschinen dieses noindex lesen können.
+User-agent: *
+Allow: /
+
+Sitemap: https://leitung-gif.github.io/nina-suma-website/sitemap.xml

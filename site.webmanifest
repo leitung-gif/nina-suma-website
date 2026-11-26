@@ -1,0 +1,27 @@
+{
+  "name": "Nina Suma",
+  "short_name": "Nina Suma",
+  "lang": "de-CH",
+  "start_url": "./index.html",
+  "display": "browser",
+  "theme_color": "#074ea1",
+  "background_color": "#fbf9f4",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
